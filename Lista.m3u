@@ -600,13 +600,6 @@ http://190.102.120.20:8000/play/a05t/index.m3u8?hls
 https://azt-cz.otteravision.com/azt/cz/cz.m3u8
 
 
-#EXTINF:-1 tvg-id="Canal.TV.Azteca.Corazón.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/az_corazon-mediano.png" group-title="Mundo" tvg-shape="landscape",Azteca Corazon OP2
-http://190.102.120.20:8000/play/a05s/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.TV.Azteca.Corazón.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/az_corazon-mediano.png" group-title="Mundo" tvg-shape="landscape",Azteca Corazon OP3
-http://190.102.120.20:8000/play/a02r/index.m3u8?hls
-
-
 
 #EXTINF:-1 tvg-id="Canal.TNT.Novelas.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica-mediano.png" group-title="Mundo",TNT Novelas 
 http://181.119.185.32:8000/play/a00r/index.m3u8?hls
