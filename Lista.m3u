@@ -136,9 +136,6 @@ http://187.245.231.226:8000/play/a0uz/index.m3u8
 #EXTINF:-1 tvg-id="Canal.Azteca.7..(México).sv" tvg-name="Canal Azteca 7 (México)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7-mediano.png" tvg-country="MX" group-title="Mundo",Azteca 7 OP4
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 
-#EXTINF:-1 tvg-id="Canal.Azteca.7..(México).sv" tvg-name="Canal Azteca 7 (México)" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7-mediano.png" tvg-country="MX" group-title="Mundo",Azteca 7 OP5
-https://list.iptvcat.net/my_list/s/e28f7b6888ea0ea62bd7267a8febf342.m3u8
-
 
 #EXTINF:-1 tvg-logo="https://files.catbox.moe/ao2zws.png" group-title="24/7",Run Time Latino
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=2154
