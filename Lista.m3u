@@ -1324,19 +1324,11 @@ http://190.60.45.197:2222/play/a03t/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space
-http://181.119.185.32:8000/play/a00d/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP2 
-http://190.102.120.20:8000/play/a00c/index.m3u8?hls
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP3
-http://181.224.255.210:8001/play/a0ma/index.m3u8?hls
+http://38.134.250.110:8000/play/a007/65046787.m3u8
 
 #EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP4
 http://38.226.49.253:8000/play/a064/index.m3u8?hls
 
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP5
-http://190.102.120.20:8000/play/a00m/index.m3u8?hls
 
 
 
