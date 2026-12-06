@@ -1324,10 +1324,8 @@ http://190.60.45.197:2222/play/a03t/index.m3u8?hls
 
 
 #EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space
-http://38.134.250.110:8000/play/a007/65046787.m3u8
-
-#EXTINF:-1 tvg-id="Canal.Space.mx" tvg-logo="https://imagenes.gatotv.com/logos/canales/oscuros/space-mediano.png" group-title="Cine" tvg-shape="landscape",Space OP4
 http://38.226.49.253:8000/play/a064/index.m3u8?hls
+
 
 
 
